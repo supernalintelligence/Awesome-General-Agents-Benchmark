@@ -141,6 +141,7 @@ Benchmarks that evaluate capabilities in specific domains or fields.
 | Benchmark | Focus | Top Performers | Human Performance |
 |-----------|-------|---------------|-------------------|
 | [GPQA](https://arxiv.org/abs/2311.12022) | Graduate-level scientific reasoning | Claude 3.7 Sonnet w/thinking (84.8%), Grok 3 (84.6%) | 89% |
+| [REFUTE](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) | Scientific critique and epistemic calibration | GLM-5.1 (Truth Score), Grok family (critique tier) | N/A |
 | [SuperGPQA](https://turtles.ai/benchmarks/super-gpqa) | 285 graduate-level disciplines | Various frontier models | Expert |
 | [HLE](https://openai.com/research/hle) | Safety-critical, long-horizon reasoning | DeepSeek R1, GPT-4, Claude 3.7 (all ~67%) | N/A |
 
