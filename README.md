@@ -155,6 +155,7 @@ Benchmarks that evaluate capabilities in specific domains or fields.
 | [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) | Basic Python programming | Claude 3.7 Sonnet (90.0%), GPT-4.1 (89.0%) | 95% |
 | [Codeforces](https://codeforces.com/ratings) | Competitive programming | o3-mini high (2130 ELO) | 2500+ |
 | [SWE-Lancer](https://openai.com/research/swe-lancer) | Freelance-style software tasks | Claude 3.5 Sonnet ($208K), OpenAI o1 ($195K) | N/A |
+| [ShopPay Audit Benchmark](https://github.com/Dmatut7/shoppay-audit-benchmark) | Business-logic audit benchmark for coding agents using spec-grounded payment and wallet defects | N/A | N/A |
 
 ### Web and GUI Interaction
 
