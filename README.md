@@ -119,6 +119,7 @@ Benchmarks focused specifically on evaluating AI agent capabilities.
 | [AgentSims](https://github.com/agentsims/agentsims) | Simulation-based agent evaluation | UI-TARS (~60%), Voyager (~58%), ReAct (~55%) | 90% |
 | [MLE-bench](https://github.com/OpenAI/mle-bench) | Agent self-improvement and autonomy | Top GPT-4-based agents (~60%) | N/A |
 | [TP3T](https://github.com/agent-s-team/tp3t) | Cross-platform performance benchmark | Agent S2 (52.81% Windows, 16.51% Android improvement) | N/A |
+| [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) | Multi-agent orchestration prompting (role-fragment assignment + prompt writing) | GPT-5.5 (62.0% pass rate) | N/A |
 
 ## Domain-Specific Benchmarks
 
