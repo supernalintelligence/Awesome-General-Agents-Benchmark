@@ -160,6 +160,7 @@ Benchmarks that evaluate capabilities in specific domains or fields.
 
 | Benchmark | Focus | Top Performers | Human Performance |
 |-----------|-------|---------------|-------------------|
+| [ClawBench](https://claw-bench.com/) | 153 everyday online tasks across 144 live websites with safe submission interception | Claude Sonnet 4.6 (33.3%) | N/A |
 | [WebArena](https://webarena.dev/) | Web navigation and form interaction | Various Research Agents (~44%) | 92% |
 | [BrowseComp](https://openai.com/research/browsing-web) | Complex web browsing and search | Deep Research Agent (51.5%), GPT-4o (1.9%) | 88% |
 | [WebVoyager](https://github.com/web-voyager/webvoyager) | Cross-site navigation and task chaining | Research agents (52.0%) | 91% |
