@@ -176,6 +176,8 @@ Benchmarks that evaluate capabilities in specific domains or fields.
 | [Real Website Benchmark](https://github.com/real-website-benchmark) | 15 real-world website tasks | WebVoyager (59.1% success) | N/A |
 | [ChatGPT Operator](https://research.aimultiple.com/ai-agents-benchmark/) | Web tasks including sign-ins | ChatGPT Operator (50%) | 100% |
 
+| [ClawBench](https://github.com/reacher-z/ClawBench) | 153 + 130 everyday tasks on live production websites; two-stage scoring (HTTP-request interception + LLM payload judge) | claude-opus-4-7 (54.7% V2 Intercepted), claude-opus-4-6 (61.4% V1) | N/A |
+
 ## Multi-Modal Benchmarks
 
 Benchmarks that evaluate capabilities across multiple modalities (text, vision, etc.).
